@@ -67,7 +67,7 @@ The first workflow processes incoming orders. The second monitors order status c
 
 ## Dashboard
 
-![OrderFlow Dashboard](dashboard-image-placeholder)
+![OrderFlow Dashboard](screenshots/ACTUAL_IMAGE_NAME.jpg)
 
 The Google Sheets dashboard provides an overview of order activity and status distribution.
 
