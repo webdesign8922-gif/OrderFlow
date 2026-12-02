@@ -1,205 +1,224 @@
 # OrderFlow — Automated Order Management System
 
 <p align="center">
-  <img src="screenshots/orderflow-cover.png.png" alt="OrderFlow Cover" width="850">
+  <img src="screenshots/orderflow-cover.png.png" alt="OrderFlow Cover" width="100%">
 </p>
 
 <p align="center">
-  **Automate orders. Simplify operations. Keep customers informed.**
+  **Collect Orders. Automate Operations. Keep Customers Informed.**
 </p>
 
 <p align="center">
-  <a href="PUT_YOUR_LIVE_DEMO_LINK_HERE">Live Demo — Order Submission Form</a>
+  **A Business Automation Case Study**
 </p>
 
-> **Demo Notice:** OrderFlow is a portfolio demonstration project, not a real online store. No real products are sold, payments are collected, or deliveries fulfilled. Use fictional test data only. Do not submit sensitive personal or payment information.
+> **About the cover:** The cover is a conceptual illustration. Its dashboard figures are illustrative and do not represent measured project results.
+
+> **Demo Notice:** OrderFlow is a portfolio demonstration, not a real online store. No real products are sold, payments are collected, or deliveries fulfilled. Use fictional test data only. Never submit sensitive personal or payment information.
 
 ---
 
-## Overview
+## 01. Project Overview
 
-OrderFlow is an automated order management system built with **n8n, Google Sheets, and Gmail**.
+OrderFlow is an automated order management system designed to demonstrate how small businesses can streamline their order operations using workflow automation.
 
-It demonstrates how small businesses can automate order collection, centralize order records, monitor order statuses, and keep customers informed through email notifications.
+Built with:
 
-## The Business Problem
+- n8n
+- Google Sheets
+- Gmail
 
-Managing orders manually can lead to:
+The system automates order collection, record management, status monitoring, and customer email notifications.
+
+## 02. Business Challenge
+
+Small businesses frequently handle customer orders through disconnected tools and manual processes.
+
+This can create several operational problems:
 
 - Delayed order processing.
-- Incorrect or inconsistent order records.
+- Inconsistent order records.
 - Missing customer updates.
-- Repetitive administrative work.
+- Repetitive administrative tasks.
 - Duplicate notifications.
+- Limited visibility into order activity.
 
-## The Solution
+## 03. Proposed Solution
 
-OrderFlow uses two automated workflows to simplify order management.
-
-### 1. Order Intake
-
-- Collects customer orders through an online form.
-- Generates a unique Order ID.
-- Stores order information in Google Sheets.
-- Sends an email notification to the store.
-
-### 2. Customer Notifications
-
-- Monitors order status changes.
-- Validates customer email addresses.
-- Prevents duplicate notifications when the status remains unchanged.
-- Sends automated customer updates.
-- Records the last notified status and timestamp.
-
-**Supported notification statuses:**
-
-`Processing` · `Shipped` · `Delivered` · `Cancelled`
-
----
-
-## How It Works
-
-<p align="center">
-  **Customer Form → n8n → Google Sheets → Gmail**
-</p>
-
-The first workflow handles incoming orders. The second monitors order status changes and sends relevant customer updates.
-
----
-
-## Dashboard
-
-![OrderFlow Dashboard](screenshots/IMG_20261202_033455.jpg)
-
-The Google Sheets dashboard provides an overview of order activity and status distribution.
-
-## Project Screenshots
-
-### Order Management
-
-![Order Management](screenshots/IMG_20261202_033528.jpg)
-
-### Order Tracking
-
-![Order Tracking](screenshots/IMG_20261202_033813.jpg)
-
-### Workflow Overview
-
-![Workflow Overview](screenshots/IMG_20261202_033825.jpg)
-
-### Additional Project View
-
-![Additional Project View](screenshots/IMG_20261202_033836.jpg)
+OrderFlow connects order collection, spreadsheet-based management, and email communication through two automated workflows.
 
 ### Workflow 1 — Order Intake
 
-![Order Intake Workflow](screenshots/workflow-order-intake.png.jpg)
+1. Customer submits an online order form.
+2. n8n generates a unique Order ID.
+3. Order information is stored in Google Sheets.
+4. The store receives an email notification.
 
 ### Workflow 2 — Customer Notifications
 
+1. Google Sheets Trigger monitors order updates.
+2. The workflow identifies qualifying status changes.
+3. Customer email addresses are validated.
+4. Previously notified statuses are checked.
+5. Gmail sends the appropriate customer update.
+6. Google Sheets records the last notified status and timestamp.
+
+Supported notification statuses:
+
+`Processing` · `Shipped` · `Delivered` · `Cancelled`
+
+## 04. System Architecture
+
+<p align="center">
+  **Customer Form**
+  ↓
+  **n8n Automation**
+  ↓
+  **Google Sheets**
+  ↓
+  **Gmail Notifications**
+</p>
+
+The two workflows operate independently to handle incoming orders and subsequent customer updates.
+
+## 05. Dashboard & Interface
+
+### Main Dashboard
+
+![OrderFlow Dashboard](screenshots/IMG_20261202_033813.jpg)
+
+The dashboard displays order activity, active orders, completion rate, and order status distribution.
+
+### Status Analytics
+
+![Order Status Analytics](screenshots/IMG_20261202_033528.jpg)
+
+Visual summaries help administrators understand how orders are distributed across different statuses.
+
+### Order Management
+
+![Order Management](screenshots/IMG_20261202_033836.jpg)
+
+The spreadsheet provides centralized order records, including customer details, product information, order IDs, and current statuses.
+
+### Order Tracking
+
+![Order Tracking](screenshots/IMG_20261202_033825.jpg)
+
+Notification tracking records the last notified status and timestamp.
+
+## 06. Automation Workflows
+
+### Order Intake Workflow
+
+![Order Intake Workflow](screenshots/workflow-order-intake.png.jpg)
+
+### Customer Notifications Workflow
+
 ![Customer Notifications Workflow](screenshots/workflow-customer-notifications.png.jpg)
 
----
-
-## Key Features
+## 07. Key Capabilities
 
 - Automated order collection.
 - Unique order identification.
-- Centralized order tracking.
-- Dynamic order dashboard.
-- Automated customer email notifications.
+- Centralized order management.
+- Dynamic dashboard.
+- Automated customer notifications.
 - Duplicate notification prevention.
 - Basic email validation.
 - Missing email handling.
 - Notification history tracking.
 - Error-handling and administrative alert paths.
 
-## Technology Stack
-
-| Technology | Purpose |
-|---|---|
-| n8n | Workflow automation |
-| Google Sheets | Order database and dashboard |
-| Gmail | Email notifications |
-| GitHub | Project documentation and version control |
-
-## Testing & Verification
+## 08. Testing & Verification
 
 The following behaviors were tested using dedicated test data:
 
-- Order submission and storage.
-- Customer email notification.
-- Notification status and timestamp recording.
-- Notifications after subsequent status changes.
-- Prevention of duplicate notifications when the status remains unchanged.
-- Skipping notifications when the customer email is missing.
+| Test | Result |
+|---|---|
+| Order submission | Successful |
+| Google Sheets storage | Successful |
+| Store email notification | Successful |
+| Customer email notification | Successful |
+| Status change notification | Successful |
+| Duplicate notification prevention | Successful |
+| Missing customer email handling | Successful |
+| Notification status recording | Successful |
 
 Failure-handling paths were tested using simulated errors and test nodes.
 
-**Verification limitation:** Live Gmail and Google Sheets failure-alert delivery has not been verified.
+**Known limitation:** Live Gmail and Google Sheets failure-alert delivery has not been verified.
 
-## Demo Data & Privacy
+## 09. Technology Stack
 
-The portfolio spreadsheet uses synthetic demonstration data and is separate from the original spreadsheet connected to the published workflows.
+| Technology | Role |
+|---|---|
+| n8n | Workflow automation |
+| Google Sheets | Data management and dashboard |
+| Gmail | Email communication |
+| GitHub | Project documentation and portfolio |
 
-All customer information in the demonstration dataset is fictional.
+## 10. Data Privacy & Security
 
-Never publish credentials, private spreadsheet IDs, or personal customer information.
+- Demonstration data is synthetic.
+- The portfolio spreadsheet is separate from the original spreadsheet connected to the published workflows.
+- No real customer payment information is required.
+- Credentials and private connection details must never be included in public exports.
+- Public screenshots should use fictional customer information.
 
-## Installation & Configuration
+## 11. Business Value
 
-**Required services:**
+OrderFlow demonstrates how automation can help a small business:
 
-- n8n
-- Google Sheets
-- Gmail
+- Reduce repetitive manual order handling.
+- Improve visibility into order activity.
+- Standardize customer communication.
+- Maintain consistent order records.
+- Reduce unnecessary duplicate notifications.
 
-Workflow export files and detailed installation instructions will be provided separately after security review.
+Actual time savings and business performance improvements have not been measured in this demonstration.
 
-## Project Structure
+## 12. Our Services
 
-```text
-OrderFlow/
-│
-├── README.md
-│
-├── screenshots/
-│   ├── orderflow-cover.png.png
-│   ├── IMG_20261202_033455.jpg
-│   ├── IMG_20261202_033528.jpg
-│   ├── IMG_20261202_033813.jpg
-│   ├── IMG_20261202_033825.jpg
-│   ├── IMG_20261202_033836.jpg
-│   ├── workflow-order-intake.png.jpg
-│   └── workflow-customer-notifications.png.jpg
-│
-├── workflows/
-│
-└── docs/
-```
+OrderFlow is one example of the business solutions we can develop.
 
-## Need a Similar System for Your Business?
+Our service areas include:
 
-I can build and customize automated order management systems for small businesses.
+**Web Design**
+- Business websites.
+- Landing pages.
+- Responsive website interfaces.
 
-**Available services:**
+**AI & Workflow Automation**
+- Business process automation.
+- Customer communication workflows.
+- Form and spreadsheet integrations.
+- Administrative automation.
 
-- Online order collection forms.
-- Automated order tracking.
-- Customer email notifications.
-- Google Sheets dashboards.
-- Custom workflow automation.
+**Data Management**
+- Spreadsheet organization.
+- Data cleaning.
+- Automated reporting.
+- Business dashboards.
 
-Interested in automating your business operations?
+## 13. Need a Similar Solution?
 
-**Contact me through my freelance profile to discuss your requirements.**
+Every business has different operational requirements.
+
+We can design and customize automation systems based on your business processes, existing tools, and objectives.
+
+**Interested in working with us?**
+
+Visit our [GitHub profile](https://github.com/webdesign8922-gif) to explore our work and find the available contact options.
 
 ---
 
-## Project Status
+## 14. Project Status
 
-OrderFlow is a functional portfolio demonstration of workflow automation and spreadsheet-based order management.
+**Status:** Functional Portfolio Demonstration
 
-It is not a production-ready commercial order management platform.
+OrderFlow demonstrates practical workflow automation and spreadsheet-based order management.
 
-**Developed as an independent automation portfolio project.**
+It is not presented as a production-ready commercial order management platform.
+
+**Project developed as part of an independent business automation portfolio.**
