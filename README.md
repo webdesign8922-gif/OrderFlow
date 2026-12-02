@@ -2,21 +2,17 @@
 
 ![OrderFlow Cover](screenshots/orderflow-cover.png.png)
 
-## Live Demo
+**An automated order management system built with n8n, Google Sheets, and Gmail.**
 
-**[Open the Order Submission Form](https://nooraldin8922.app.n8n.cloud/form/e0cd890e-5ee6-4617-a325-1ee487ea038d)**
+[**Live Demo — Submit a Test Order**](https://nooraldin8922.app.n8n.cloud/form/e0cd890e-5ee6-4617-a325-1ee487ea038d)
 
-Submit a test order to experience the automated order intake workflow.
-
-<sub>Note: This is a portfolio demonstration only. No real products are sold, payments are collected, or deliveries fulfilled. Please use fictional test data only.</sub>
+> **Demo Notice:** OrderFlow is a portfolio demonstration project, not a real online store. No real products are sold, payments are collected, or deliveries fulfilled. Use fictional test data only.
 
 ---
 
 ## Overview
 
-OrderFlow is a portfolio project demonstrating an automated order management system built with n8n, Google Sheets, and Gmail.
-
-The project demonstrates how incoming orders can be collected, stored, tracked, and communicated to customers through automated workflows.
+OrderFlow demonstrates how incoming orders can be collected, stored, tracked, and communicated to customers through automated workflows.
 
 ## Business Problem
 
@@ -56,29 +52,41 @@ OrderFlow uses two automated workflows to simplify order management:
 5. Gmail sends the customer an update.
 6. Google Sheets records the last notified status and timestamp.
 
-Supported notification statuses:
+**Supported notification statuses:**
 
 - Processing
 - Shipped
 - Delivered
 - Cancelled
 
+### Workflow Diagrams
+
+**Order Intake Workflow**
+
+![Order Intake Workflow](screenshots/workflow-order-intake.png.jpg)
+
+**Customer Notifications Workflow**
+
+![Customer Notifications Workflow](screenshots/workflow-customer-notifications.png.jpg)
+
+---
+
 ## Dashboard
 
 The Google Sheets dashboard provides an overview of order activity and status distribution.
 
-![Dashboard](screenshots/IMG_20261202_033455.jpg)
-
 It updates dynamically when order statuses change.
+
+![Dashboard](screenshots/IMG_20261202_033455.jpg)
 
 ## Technologies Used
 
-| Technology    | Purpose                             |
-| ------------- | ----------------------------------- |
-| n8n           | Workflow automation                 |
-| Google Sheets | Order database and dashboard        |
-| Gmail         | Email notifications                 |
-| GitHub        | Project documentation and portfolio |
+| Technology | Purpose |
+|---|---|
+| n8n | Workflow automation |
+| Google Sheets | Order database and dashboard |
+| Gmail | Email notifications |
+| GitHub | Project documentation and portfolio |
 
 ## Key Features
 
@@ -101,71 +109,3 @@ The following behaviors were tested successfully using a dedicated test order:
 - Recording notification status and timestamp.
 - Notification after a subsequent status change.
 - Prevention of duplicate notifications when the status remains unchanged.
-- Skipping notifications when the customer email is missing.
-
-Failure-handling paths were tested using simulated errors and test nodes. Live Gmail and Google Sheets failure-alert delivery has not been verified.
-
-## Demo Data
-
-The portfolio spreadsheet copy uses synthetic demonstration data.
-
-![Orders Management](screenshots/IMG_20261202_033528.jpg)
-
-It is separate from the original spreadsheet connected to the published workflows.
-
-All customer information in the demonstration dataset is fictional.
-
-## Project Screenshots
-
-### Dashboard
-
-![Dashboard View](screenshots/IMG_20261202_033813.jpg)
-
-### Orders Management
-
-![Orders View](screenshots/IMG_20261202_033825.jpg)
-
-### Order Tracking
-
-![Order Tracking](screenshots/IMG_20261202_033836.jpg)
-
-### Workflow Overview
-
-![Workflow Overview](screenshots/IMG_20261202_033455.jpg)
-
-### Additional Project View
-
-![Additional View](screenshots/IMG_20261202_033528.jpg)
-
-### Workflow 1 — Order Intake
-
-![Order Intake Workflow](screenshots/workflow-order-intake.png.jpg)
-
-### Workflow 2 — Customer Notifications
-
-![Customer Notifications Workflow](screenshots/workflow-customer-notifications.png.jpg)
-
-## Project Structure
-
-```text
-OrderFlow/
-│
-├── README.md
-│
-└── screenshots/
-    ├── README.md
-    ├── orderflow-cover.png.png
-    ├── IMG_20261202_033455.jpg
-    ├── IMG_20261202_033528.jpg
-    ├── IMG_20261202_033813.jpg
-    ├── IMG_20261202_033825.jpg
-    ├── IMG_20261202_033836.jpg
-    ├── workflow-order-intake.png.jpg
-    └── workflow-customer-notifications.png.jpg
-```
-
-## Project Purpose
-
-This project was developed as a portfolio demonstration of workflow automation, spreadsheet-based order management, and customer communication.
-
-It is a demonstration project, not a production-ready commercial order management platform.
