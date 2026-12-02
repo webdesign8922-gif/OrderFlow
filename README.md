@@ -1,161 +1,179 @@
-# OrderFlow — Order Management Automation
+# OrderFlow — Automated Order Management System
 
-![OrderFlow Cover](screenshots/orderflow-cover.png.png)
+**Turn manual order handling into an organized, automated process.**
 
-[**Live Demo — Open the Order Submission Form**](https://nooraldin8922.app.n8n.cloud/form/e0cd890e-5ee6-4617-a325-1ee487ea038d)
+OrderFlow helps small businesses collect orders, track their status, and keep customers informed through automated email notifications.
 
-> **Demo Notice:** OrderFlow is a portfolio demonstration project, not a real online store. No real products are sold, payments are collected, or deliveries fulfilled. The live form is provided for testing purposes only. Please use fictional test data and do not submit sensitive personal or payment information.
+Built with n8n, Google Sheets, and Gmail.
+
+## Live Demo
+
+**[Open the Order Submission Form](PUT_YOUR_DEMO_LINK_HERE)**
+
+> This is a portfolio demonstration. Use fictional test data only. No real products are sold, payments are collected, or deliveries fulfilled. Do not submit sensitive personal or payment information.
 
 ---
 
-## Overview
+## The Business Problem
 
-OrderFlow is a portfolio project demonstrating an automated order management system built with n8n, Google Sheets, and Gmail.
-
-The project demonstrates how incoming orders can be collected, stored, tracked, and communicated to customers through automated workflows.
-
-## Business Problem
-
-Managing orders manually can lead to:
+Small businesses often manage customer orders manually, which can lead to:
 
 - Delayed order processing.
-- Incorrect or inconsistent order records.
-- Missing customer updates.
+- Missing or inconsistent order records.
+- Customers not receiving status updates.
 - Repetitive administrative work.
+- Duplicate or unnecessary notifications.
 
-## Proposed Solution
+## The Solution
 
-OrderFlow uses two automated workflows to simplify order management:
+OrderFlow automates two essential parts of the order management process.
 
-1. **Order Intake:** Collects order details through a form, stores them in Google Sheets, and notifies the store.
-2. **Customer Notifications:** Detects qualifying order status changes and sends email updates to customers.
+### 1. Automated Order Intake
 
-## System Architecture
+- Collects customer orders through an online form.
+- Generates a unique Order ID.
+- Stores order information in Google Sheets.
+- Sends an email notification to the store.
 
-### Workflow 1 — Order Intake
+### 2. Automated Customer Notifications
 
-**Process:**
+- Monitors order status changes.
+- Validates customer email addresses.
+- Checks whether a notification has already been sent for the current status.
+- Sends automated customer updates.
+- Records the last notified status and timestamp.
 
-1. Customer submits an order through an n8n form.
-2. n8n generates a unique Order ID.
-3. Order information is added to Google Sheets.
-4. The store receives an email notification.
-
-### Workflow 2 — Customer Notifications
-
-**Process:**
-
-1. Google Sheets Trigger monitors changes to the Order Status column.
-2. The workflow checks whether the status change qualifies for notification.
-3. It validates the customer email address.
-4. It checks whether the customer has already been notified about that status.
-5. Gmail sends the customer an update.
-6. Google Sheets records the last notified status and timestamp.
-
-**Supported notification statuses:**
+**Supported statuses:**
 
 - Processing
 - Shipped
 - Delivered
 - Cancelled
 
+---
+
+## How It Works
+
+Customer submits an order → n8n processes the information → Google Sheets stores the order → Gmail sends notifications.
+
+The second workflow monitors order status changes and communicates updates to customers.
+
 ## Dashboard
 
 The Google Sheets dashboard provides an overview of order activity and status distribution.
 
-![Dashboard](screenshots/IMG_20261202_033455.jpg)
+![OrderFlow Dashboard](screenshots/REPLACE_WITH_DASHBOARD_IMAGE.png)
 
-It updates dynamically when order statuses change.
+## Project Screenshots
 
-## Technologies Used
+### Order Management
 
-| Technology | Purpose |
-|---|---|
-| n8n | Workflow automation |
-| Google Sheets | Order database and dashboard |
-| Gmail | Email notifications |
-| GitHub | Project documentation and portfolio |
+![Order Management](screenshots/REPLACE_WITH_ORDER_MANAGEMENT_IMAGE.png)
+
+### Order Tracking
+
+![Order Tracking](screenshots/REPLACE_WITH_ORDER_TRACKING_IMAGE.png)
+
+### Order Intake Workflow
+
+![Order Intake Workflow](screenshots/REPLACE_WITH_INTAKE_WORKFLOW_IMAGE.png)
+
+### Customer Notifications Workflow
+
+![Customer Notifications Workflow](screenshots/REPLACE_WITH_NOTIFICATION_WORKFLOW_IMAGE.png)
+
+---
 
 ## Key Features
 
 - Automated order collection.
 - Unique order identification.
 - Centralized order tracking.
-- Dynamic order status dashboard.
+- Dynamic order dashboard.
 - Automated customer email notifications.
 - Duplicate notification prevention.
-- Tracking of the last notified status and timestamp.
-- Basic email validation.
+- Email validation.
+- Missing email handling.
+- Notification history tracking.
 - Error-handling and administrative alert paths.
 
-## Testing
+## Technology Stack
 
-The following behaviors were tested successfully using a dedicated test order:
+| Technology | Purpose |
+|---|---|
+| n8n | Workflow automation |
+| Google Sheets | Order database and dashboard |
+| Gmail | Email notifications |
+| GitHub | Project documentation and version control |
+
+## Testing & Verification
+
+The following behaviors were tested using dedicated test data:
 
 - Order submission and storage.
 - Customer email notification.
-- Recording notification status and timestamp.
-- Notification after a subsequent status change.
-- Prevention of duplicate notifications when the status remains unchanged.
-- Skipping notifications when the customer email is missing.
+- Notification status and timestamp recording.
+- Notifications after subsequent status changes.
+- Duplicate notification prevention.
+- Skipping notifications when customer email is missing.
 
-Failure-handling paths were tested using simulated errors and test nodes. Live Gmail and Google Sheets failure-alert delivery has not been verified.
+Failure-handling paths were tested using simulated errors and test nodes.
 
-## Demo Data
+Live Gmail and Google Sheets failure-alert delivery has not been verified.
 
-The portfolio spreadsheet copy uses synthetic demonstration data.
+## Installation & Configuration
 
-It is separate from the original spreadsheet connected to the published workflows.
+Installation instructions and workflow configuration details will be provided in the project documentation.
 
-All customer information in the demonstration dataset is fictional.
+Required services:
 
-## Project Screenshots
-
-### Orders Management
-
-![Orders Management](screenshots/IMG_20261202_033528.jpg)
-
-### Order Tracking
-
-![Order Tracking](screenshots/IMG_20261202_033813.jpg)
-
-### Workflow Overview
-
-![Workflow Overview](screenshots/IMG_20261202_033825.jpg)
-
-### Additional Project View
-
-![Additional Project View](screenshots/IMG_20261202_033836.jpg)
-
-### Workflow 1 — Order Intake
-
-![Order Intake Workflow](screenshots/workflow-order-intake.png.jpg)
-
-### Workflow 2 — Customer Notifications
-
-![Customer Notifications Workflow](screenshots/workflow-customer-notifications.png.jpg)
+- n8n
+- Google Sheets
+- Gmail
 
 ## Project Structure
 
 ```text
 OrderFlow/
-│
 ├── README.md
-│
-└── screenshots/
-    ├── README.md
-    ├── orderflow-cover.png.png
-    ├── IMG_20261202_033455.jpg
-    ├── IMG_20261202_033528.jpg
-    ├── IMG_20261202_033813.jpg
-    ├── IMG_20261202_033825.jpg
-    ├── IMG_20261202_033836.jpg
-    ├── workflow-order-intake.png.jpg
-    └── workflow-customer-notifications.png.jpg
+├── workflows/
+├── screenshots/
+├── docs/
+└── demo/
 ```
 
-## Project Purpose
+## Demo Data & Privacy
 
-This project was developed as a portfolio demonstration of workflow automation, spreadsheet-based order management, and customer communication.
+The portfolio spreadsheet uses synthetic demonstration data.
 
-It is a demonstration project, not a production-ready commercial order management platform.
+It is separate from the original spreadsheet connected to the published workflows.
+
+All customer information in the demonstration dataset is fictional.
+
+Never publish credentials, private spreadsheet IDs, or personal customer information.
+
+## Need a Similar System for Your Business?
+
+I can build and customize automated order management systems for small businesses.
+
+Possible customizations include:
+
+- Order collection forms.
+- Automated order tracking.
+- Customer email notifications.
+- Google Sheets dashboards.
+- Workflow automation tailored to your business.
+
+**Interested in automating your business operations?**
+
+Contact me through my freelance profile to discuss your requirements.
+
+---
+
+## Project Status
+
+OrderFlow is a functional portfolio demonstration of workflow automation and spreadsheet-based order management.
+
+It is not a production-ready commercial order management platform.
+
+**Developed as an independent automation portfolio project.**
