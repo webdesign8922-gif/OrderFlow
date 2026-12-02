@@ -1,5 +1,7 @@
 # OrderFlow — Order Management Automation
 
+![OrderFlow Cover](screenshots/orderflow-cover.png.png)
+
 ## Overview
 
 OrderFlow is a portfolio project demonstrating an automated order management system built with n8n, Google Sheets, and Gmail.
@@ -9,6 +11,7 @@ The project demonstrates how incoming orders can be collected, stored, tracked, 
 ## Business Problem
 
 Managing orders manually can lead to:
+
 - Delayed order processing.
 - Incorrect or inconsistent order records.
 - Missing customer updates.
@@ -44,6 +47,7 @@ OrderFlow uses two automated workflows to simplify order management:
 6. Google Sheets records the last notified status and timestamp.
 
 Supported notification statuses:
+
 - Processing
 - Shipped
 - Delivered
@@ -100,18 +104,23 @@ All customer information in the demonstration dataset is fictional.
 ## Project Screenshots
 
 ### Dashboard
+
 ![OrderFlow Dashboard](screenshots/IMG_20261202_033455.jpg)
 
 ### Orders Management
+
 ![OrderFlow Orders](screenshots/IMG_20261202_033528.jpg)
 
 ### Order Tracking
+
 ![OrderFlow Tracking](screenshots/IMG_20261202_033813.jpg)
 
 ### Workflow Overview
+
 ![OrderFlow Workflow](screenshots/IMG_20261202_033825.jpg)
 
 ### Additional Project View
+
 ![OrderFlow Project](screenshots/IMG_20261202_033836.jpg)
 
 ## Project Structure
@@ -123,6 +132,7 @@ OrderFlow/
 │
 └── screenshots/
     ├── README.md
+    ├── orderflow-cover.png.png
     ├── IMG_20261202_033455.jpg
     ├── IMG_20261202_033528.jpg
     ├── IMG_20261202_033813.jpg
