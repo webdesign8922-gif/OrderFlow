@@ -5,11 +5,11 @@
 </p>
 
 <p align="center">
-  <strong>Automate order management. Track every order. Keep customers informed.</strong>
+  **Automate orders. Simplify operations. Keep customers informed.**
 </p>
 
 <p align="center">
-  <a href="PUT_YOUR_DEMO_LINK_HERE">Live Demo — Order Submission Form</a>
+  <a href="PUT_YOUR_LIVE_DEMO_LINK_HERE">Live Demo — Order Submission Form</a>
 </p>
 
 > **Demo Notice:** OrderFlow is a portfolio demonstration project, not a real online store. No real products are sold, payments are collected, or deliveries fulfilled. Use fictional test data only. Do not submit sensitive personal or payment information.
@@ -18,23 +18,23 @@
 
 ## Overview
 
-OrderFlow is an automated order management system built with n8n, Google Sheets, and Gmail.
+OrderFlow is an automated order management system built with **n8n, Google Sheets, and Gmail**.
 
-It demonstrates how small businesses can collect orders, organize records, track order statuses, and send customer notifications automatically.
+It demonstrates how small businesses can automate order collection, centralize order records, monitor order statuses, and keep customers informed through email notifications.
 
-## Business Problem
+## The Business Problem
 
-Manual order management can result in:
+Managing orders manually can lead to:
 
 - Delayed order processing.
-- Incorrect or inconsistent records.
+- Incorrect or inconsistent order records.
 - Missing customer updates.
 - Repetitive administrative work.
 - Duplicate notifications.
 
 ## The Solution
 
-OrderFlow uses two automated workflows.
+OrderFlow uses two automated workflows to simplify order management.
 
 ### 1. Order Intake
 
@@ -47,11 +47,11 @@ OrderFlow uses two automated workflows.
 
 - Monitors order status changes.
 - Validates customer email addresses.
-- Prevents duplicate notifications for unchanged statuses.
+- Prevents duplicate notifications when the status remains unchanged.
 - Sends automated customer updates.
 - Records the last notified status and timestamp.
 
-Supported statuses:
+**Supported notification statuses:**
 
 `Processing` · `Shipped` · `Delivered` · `Cancelled`
 
@@ -60,14 +60,16 @@ Supported statuses:
 ## How It Works
 
 <p align="center">
-  <strong>Customer Form → n8n → Google Sheets → Gmail</strong>
+  **Customer Form → n8n → Google Sheets → Gmail**
 </p>
 
-The first workflow processes incoming orders. The second monitors order status changes and sends relevant customer updates.
+The first workflow handles incoming orders. The second monitors order status changes and sends relevant customer updates.
+
+---
 
 ## Dashboard
 
-![OrderFlow Dashboard](screenshots/ACTUAL_IMAGE_NAME.jpg)
+![OrderFlow Dashboard](screenshots/IMG_20261202_033455.jpg)
 
 The Google Sheets dashboard provides an overview of order activity and status distribution.
 
@@ -75,23 +77,27 @@ The Google Sheets dashboard provides an overview of order activity and status di
 
 ### Order Management
 
-![Order Management](screenshots/IMG_20261202_033455.jpg)
+![Order Management](screenshots/IMG_20261202_033528.jpg)
 
 ### Order Tracking
 
-![Order Tracking](screenshots/IMG_20261202_033528.jpg)
+![Order Tracking](screenshots/IMG_20261202_033813.jpg)
 
 ### Workflow Overview
 
-![Workflow Overview](screenshots/IMG_20261202_033813.jpg)
+![Workflow Overview](screenshots/IMG_20261202_033825.jpg)
 
 ### Additional Project View
 
-![Additional Project View](screenshots/IMG_20261202_033825.jpg)
+![Additional Project View](screenshots/IMG_20261202_033836.jpg)
 
-### Project Interface
+### Workflow 1 — Order Intake
 
-![Project Interface](screenshots/IMG_20261202_033836.jpg)
+![Order Intake Workflow](screenshots/workflow-order-intake.png.jpg)
+
+### Workflow 2 — Customer Notifications
+
+![Customer Notifications Workflow](screenshots/workflow-customer-notifications.png.jpg)
 
 ---
 
@@ -115,7 +121,7 @@ The Google Sheets dashboard provides an overview of order activity and status di
 | n8n | Workflow automation |
 | Google Sheets | Order database and dashboard |
 | Gmail | Email notifications |
-| GitHub | Project documentation and portfolio |
+| GitHub | Project documentation and version control |
 
 ## Testing & Verification
 
@@ -125,12 +131,12 @@ The following behaviors were tested using dedicated test data:
 - Customer email notification.
 - Notification status and timestamp recording.
 - Notifications after subsequent status changes.
-- Prevention of duplicate notifications.
+- Prevention of duplicate notifications when the status remains unchanged.
 - Skipping notifications when the customer email is missing.
 
 Failure-handling paths were tested using simulated errors and test nodes.
 
-Live Gmail and Google Sheets failure-alert delivery has not been verified.
+**Verification limitation:** Live Gmail and Google Sheets failure-alert delivery has not been verified.
 
 ## Demo Data & Privacy
 
@@ -142,28 +148,33 @@ Never publish credentials, private spreadsheet IDs, or personal customer informa
 
 ## Installation & Configuration
 
-Required services:
+**Required services:**
 
 - n8n
 - Google Sheets
 - Gmail
 
-Workflow export files and detailed installation instructions will be added to the repository after security review.
+Workflow export files and detailed installation instructions will be provided separately after security review.
 
 ## Project Structure
 
 ```text
 OrderFlow/
+│
 ├── README.md
+│
 ├── screenshots/
-│   ├── README.md
 │   ├── orderflow-cover.png.png
 │   ├── IMG_20261202_033455.jpg
 │   ├── IMG_20261202_033528.jpg
 │   ├── IMG_20261202_033813.jpg
 │   ├── IMG_20261202_033825.jpg
-│   └── IMG_20261202_033836.jpg
+│   ├── IMG_20261202_033836.jpg
+│   ├── workflow-order-intake.png.jpg
+│   └── workflow-customer-notifications.png.jpg
+│
 ├── workflows/
+│
 └── docs/
 ```
 
@@ -171,15 +182,17 @@ OrderFlow/
 
 I can build and customize automated order management systems for small businesses.
 
-Services include:
+**Available services:**
 
-- Order collection forms.
+- Online order collection forms.
 - Automated order tracking.
 - Customer email notifications.
 - Google Sheets dashboards.
-- Custom business workflow automation.
+- Custom workflow automation.
 
-**Contact me through my freelance profile to discuss your project.**
+Interested in automating your business operations?
+
+**Contact me through my freelance profile to discuss your requirements.**
 
 ---
 
