@@ -97,6 +97,23 @@ It is separate from the original spreadsheet connected to the published workflow
 
 All customer information in the demonstration dataset is fictional.
 
+## Project Screenshots
+
+### Dashboard
+![OrderFlow Dashboard](screenshots/IMG_20261202_033455.jpg)
+
+### Orders Management
+![OrderFlow Orders](screenshots/IMG_20261202_033528.jpg)
+
+### Order Tracking
+![OrderFlow Tracking](screenshots/IMG_20261202_033813.jpg)
+
+### Workflow Overview
+![OrderFlow Workflow](screenshots/IMG_20261202_033825.jpg)
+
+### Additional Project View
+![OrderFlow Project](screenshots/IMG_20261202_033836.jpg)
+
 ## Project Structure
 
 ```text
@@ -104,13 +121,13 @@ OrderFlow/
 │
 ├── README.md
 │
-├── screenshots/
-│   ├── dashboard.png
-│   ├── orders-sheet.png
-│   └── notification-tracking.png
-│
-└── documentation/
-    └── project-documentation
+└── screenshots/
+    ├── README.md
+    ├── IMG_20261202_033455.jpg
+    ├── IMG_20261202_033528.jpg
+    ├── IMG_20261202_033813.jpg
+    ├── IMG_20261202_033825.jpg
+    └── IMG_20261202_033836.jpg
 ```
 
 ## Project Purpose
