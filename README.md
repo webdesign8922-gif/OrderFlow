@@ -1,47 +1,76 @@
 # OrderFlow – Automated Order Management System
 
-OrderFlow is an automation portfolio project built with **n8n, Google Sheets, and Gmail**. It demonstrates how business order management processes can be automated, from order submission to customer status notifications.
+![OrderFlow Cover](screenshots/orderflow-cover.png.png)
 
-## Live Demo
+**An automated order management system built with n8n, Google Sheets, and Gmail.**
 
-**[Open the Order Submission Form](https://nooraldin8922.app.n8n.cloud/form/e0cd890e-5ee6-4617-a325-1ee487ea038d)**
+[Live Demo – Submit a Test Order](https://nooraldin8922.app.n8n.cloud/form/e0cd890e-5ee6-4617-a325-1ee487ea038d)
 
-Use the form to submit a test order and see how the automation processes the submitted information.
+---
 
 ## Project Overview
 
-OrderFlow consists of two automated workflows:
+OrderFlow is a portfolio demonstration project that automates order registration, management, tracking, and customer email notifications.
 
-### 1. Order Intake & Management
+It demonstrates how different business processes can be connected into automated workflows using n8n.
+
+## Screenshots
+
+### Project Preview
+
+![Project Screenshot 1](screenshots/IMG_20261202_033455.jpg)
+
+![Project Screenshot 2](screenshots/IMG_20261202_033528.jpg)
+
+![Project Screenshot 3](screenshots/IMG_20261202_033813.jpg)
+
+![Project Screenshot 4](screenshots/IMG_20261202_033825.jpg)
+
+![Project Screenshot 5](screenshots/IMG_20261202_033836.jpg)
+
+---
+
+## Workflow Architecture
+
+### 1. Order Intake Workflow
+
+![Order Intake Workflow](screenshots/workflow-order-intake.png.jpg)
+
 - Collects customer and order information through an online form.
 - Generates a unique Order ID.
-- Saves submitted orders in Google Sheets.
-- Sends an email notification to the store administrator.
-- Tracks order information and status through a dashboard.
+- Stores order information in Google Sheets.
+- Sends an administrator email notification.
+- Supports centralized order tracking.
 
-### 2. Automated Customer Notifications
-- Monitors order status changes in Google Sheets.
-- Sends email notifications when an order reaches an eligible status.
-- Prevents duplicate notifications for the same status.
+### 2. Customer Notifications Workflow
+
+![Customer Notifications Workflow](screenshots/workflow-customer-notifications.png.jpg)
+
+- Monitors order status changes.
+- Sends automated customer email notifications for eligible statuses.
+- Prevents duplicate notifications for unchanged statuses.
 - Records the last successfully notified status and timestamp.
 - Includes error-handling and administrator alert paths.
 
 ## Technologies Used
-- n8n – Workflow automation and orchestration.
-- Google Sheets – Order database and status tracking.
-- Gmail – Administrator alerts and customer notifications.
+
+- **n8n:** Workflow automation and orchestration.
+- **Google Sheets:** Order database and status tracking.
+- **Gmail:** Administrator alerts and customer notifications.
 
 ## Key Features
+
 - Automated order registration.
 - Unique order identification.
-- Centralized order tracking.
-- Automated customer email notifications.
+- Centralized order management.
+- Dynamic order status tracking.
+- Automated customer notifications.
 - Duplicate notification prevention.
-- Basic error handling and administrator alerts.
+- Error handling and administrator alerts.
 
 ## Project Purpose
 
-This project demonstrates practical workflow automation, application integration, data handling, and notification management using accessible no-code and low-code tools.
+This project demonstrates practical skills in workflow automation, application integration, data management, and business process automation.
 
 ## Demo Disclaimer
 
@@ -52,3 +81,23 @@ The live form is provided for testing and demonstration purposes only. Submitted
 No real products are sold, no payments are collected, and no actual delivery or order fulfillment is provided.
 
 Please use test information only. Do not submit sensitive personal or payment information.
+
+---
+
+## Project Structure
+
+```text
+OrderFlow/
+│
+├── screenshots/
+│   ├── orderflow-cover.png.png
+│   ├── IMG_20261202_033455.jpg
+│   ├── IMG_20261202_033528.jpg
+│   ├── IMG_20261202_033813.jpg
+│   ├── IMG_20261202_033825.jpg
+│   ├── IMG_20261202_033836.jpg
+│   ├── workflow-order-intake.png.jpg
+│   └── workflow-customer-notifications.png.jpg
+│
+└── README.md
+```
