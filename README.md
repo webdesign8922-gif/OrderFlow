@@ -123,6 +123,14 @@ All customer information in the demonstration dataset is fictional.
 
 ![OrderFlow Project](screenshots/IMG_20261202_033836.jpg)
 
+### Workflow 1 — Order Intake
+
+![Order Intake Workflow](screenshots/workflow-order-intake.png.jpg)
+
+### Workflow 2 — Customer Notifications
+
+![Customer Notifications Workflow](screenshots/workflow-customer-notifications.png.jpg)
+
 ## Project Structure
 
 ```text
@@ -137,7 +145,9 @@ OrderFlow/
     ├── IMG_20261202_033528.jpg
     ├── IMG_20261202_033813.jpg
     ├── IMG_20261202_033825.jpg
-    └── IMG_20261202_033836.jpg
+    ├── IMG_20261202_033836.jpg
+    ├── workflow-order-intake.png.jpg
+    └── workflow-customer-notifications.png.jpg
 ```
 
 ## Project Purpose
